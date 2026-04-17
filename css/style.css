@@ -1,0 +1,159 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #424242
+}
+
+
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.row {
+    display: flex;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+
+.title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 35px;
+}
+
+.title1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    padding-top: 50px;
+    padding-bottom: 5px;
+}
+
+.box1 {
+    background-color: aqua;
+    max-width: 700px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-right: 20px;
+    background-color: #FBFBFB;
+    border: 1px solid black;
+}
+
+.box2 {
+    background-color: aqua;
+    max-width: 700px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-right: 20px;
+    background-color: #FBFBFB;
+    border: 1px solid black;
+}
+
+.box {
+    background-color: aqua;
+    max-width: 700px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-right: 20px;
+    background-color: #FBFBFB;
+    border: 1px solid black;
+}
+
+
+.txt1 {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.txt2 {
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.txt01 {
+    font-weight: bold;
+    text-align: start;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.txt02 {
+    text-align: start;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.container1 {
+    background-color: black;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+}
+
+.txtt {
+    color: white;
+}
+
+.title2 {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.txtt1 {
+    color: white;
+    font-weight: bold;
+}
+
+.input {
+    padding-right: 300px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: none;
+    border-radius: 3px;
+
+}
+
+.col1 {
+    margin-left: 100px;
+}
+
+
+.textarea {
+    padding-right: 300px;
+    padding-bottom: 10px;
+}
+
+.col2 {
+    margin-left: 100px;
+    margin-top: 15px;
+}
+
+.btn {
+    margin-bottom: 45px;
+    margin-top: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    border: none;
+    border-radius: 3px;
+    background-color: #2092EC;
+    color: white;
+    cursor: pointer;
+
+}
+
+.btn:hover {
+    background-color: blueviolet;
+}
